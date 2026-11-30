@@ -5,6 +5,17 @@
 
 * **android:** bump ioncamera-android to 1.0.3 ([#97](https://github.com/ionic-team/capacitor-camera/issues/97)) ([0e07305](https://github.com/ionic-team/capacitor-camera/commit/0e073054f927c425fd094e1ef6577e4a59dbf1bb))
 
+## [9.0.0](https://github.com/ionic-team/capacitor-camera/compare/v8.2.7...v9.0.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires Capacitor 9 (@capacitor/core >=9.0.0)
+
+### Features
+
+* support Capacitor 9 ([b6db8e4](https://github.com/ionic-team/capacitor-camera/commit/b6db8e4f2716346e343f1d8acd4d2faa6a7df7eb))
+
 ## [8.2.6-next.3](https://github.com/ionic-team/capacitor-camera/compare/v8.2.6-next.2...v8.2.6-next.3) (2026-11-06)
 
 
