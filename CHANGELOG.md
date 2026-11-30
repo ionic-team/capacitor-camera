@@ -5,12 +5,33 @@
 
 * **android:** bump ioncamera-android to 1.0.3 ([#97](https://github.com/ionic-team/capacitor-camera/issues/97)) ([0e07305](https://github.com/ionic-team/capacitor-camera/commit/0e073054f927c425fd094e1ef6577e4a59dbf1bb))
 
+## [8.2.6-next.3](https://github.com/ionic-team/capacitor-camera/compare/v8.2.6-next.2...v8.2.6-next.3) (2026-11-06)
+
+
+### Bug Fixes
+
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#90](https://github.com/ionic-team/capacitor-camera/issues/90)) ([f2c068c](https://github.com/ionic-team/capacitor-camera/commit/f2c068cda1733b64940503f426cd79552c45a050))
+
+## [8.2.6-next.2](https://github.com/ionic-team/capacitor-camera/compare/v8.2.6-next.1...v8.2.6-next.2) (2026-10-23)
+
+
+### Bug Fixes
+
+* **android:** keep image editor layouts when shrinking resources ([a10cdae](https://github.com/ionic-team/capacitor-camera/commit/a10cdae894910300a22e48a43135fa7610353ca8))
+
 ## [8.2.6](https://github.com/ionic-team/capacitor-camera/compare/v8.2.5...v8.2.6) (2026-10-16)
 
 
 ### Bug Fixes
 
 * **android:** use bridge.registerForActivityResult for Fragment compatibility ([#84](https://github.com/ionic-team/capacitor-camera/issues/84)) ([41ece15](https://github.com/ionic-team/capacitor-camera/commit/41ece151d2fd80c5957c76338010b55e3181ae1a))
+
+## [8.2.6-next.1](https://github.com/ionic-team/capacitor-camera/compare/v8.2.5...v8.2.6-next.1) (2026-10-02)
+
+
+### Bug Fixes
+
+* **ios:** bump ion-ios-camera to 1.0.5 for iOS 27 UIScene compliance ([#67](https://github.com/ionic-team/capacitor-camera/issues/67)) ([b110010](https://github.com/ionic-team/capacitor-camera/commit/b1100107688dee5fcf217e23cd8e457c63e2c38c))
 
 ## [8.2.5](https://github.com/ionic-team/capacitor-camera/compare/v8.2.4...v8.2.5) (2026-10-02)
 
@@ -34,12 +55,26 @@
 
 * **android:** only apply kotlin-android plugin if not already applied ([#71](https://github.com/ionic-team/capacitor-camera/issues/71)) ([32f3094](https://github.com/ionic-team/capacitor-camera/commit/32f3094c88a59bcf3469ec1ffec75a39dcfffb4f))
 
+## [8.2.3-next.1](https://github.com/ionic-team/capacitor-camera/compare/v8.2.2...v8.2.3-next.1) (2026-08-03)
+
+
+### Bug Fixes
+
+* **ios:** bump ion-ios-camera to 1.0.5 for iOS 27 UIScene compliance ([#67](https://github.com/ionic-team/capacitor-camera/issues/67)) ([b110010](https://github.com/ionic-team/capacitor-camera/commit/b1100107688dee5fcf217e23cd8e457c63e2c38c))
+
 ## [8.2.2](https://github.com/ionic-team/capacitor-camera/compare/v8.2.1...v8.2.2) (2026-07-31)
 
 
 ### Bug Fixes
 
 * **ios:** bump ion-ios-camera to 1.0.5 for iOS 27 UIScene compliance ([#66](https://github.com/ionic-team/capacitor-camera/issues/66)) ([5ce8439](https://github.com/ionic-team/capacitor-camera/commit/5ce8439780deb8bc9679bc99e7f69b8df6f2e15e))
+
+## [8.2.2-next.1](https://github.com/ionic-team/capacitor-camera/compare/v8.2.1...v8.2.2-next.1) (2026-07-30)
+
+
+### Bug Fixes
+
+* **ios:** bump ion-ios-camera to 1.0.5 for iOS 27 UIScene compliance ([#67](https://github.com/ionic-team/capacitor-camera/issues/67)) ([b110010](https://github.com/ionic-team/capacitor-camera/commit/b1100107688dee5fcf217e23cd8e457c63e2c38c))
 
 ## [8.2.1](https://github.com/ionic-team/capacitor-camera/compare/v8.2.0...v8.2.1) (2026-07-08)
 
