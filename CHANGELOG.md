@@ -1,3 +1,5 @@
+# Changelog
+
 ## [9.0.0](https://github.com/ionic-team/capacitor-camera/compare/v8.2.7...v9.0.0) (2026-11-30)
 
 
@@ -7,7 +9,17 @@
 
 ### Features
 
+* Align plugin baselines with core ([#61](https://github.com/ionic-team/capacitor-camera/issues/61)) ([ef62ce5](https://github.com/ionic-team/capacitor-camera/commit/ef62ce56723384fe864a4a78f75d160e007d0b35))
 * support Capacitor 9 ([b6db8e4](https://github.com/ionic-team/capacitor-camera/commit/b6db8e4f2716346e343f1d8acd4d2faa6a7df7eb))
+* Upgrade AGP to 9.4.1 and Gradle to 9.8.2 ([#89](https://github.com/ionic-team/capacitor-camera/issues/89)) ([4694471](https://github.com/ionic-team/capacitor-camera/commit/4694471f2ba11da6b2583805e5461de655377196))
+
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#96](https://github.com/ionic-team/capacitor-camera/issues/96)) ([c76d270](https://github.com/ionic-team/capacitor-camera/commit/c76d2707d058d6cb7cc7f3e6a56d1a84790a580b))
+* **android:** keep image editor layouts when shrinking resources ([a10cdae](https://github.com/ionic-team/capacitor-camera/commit/a10cdae894910300a22e48a43135fa7610353ca8))
+* **ios:** bump ion-ios-camera to 1.0.5 for iOS 27 UIScene compliance ([#67](https://github.com/ionic-team/capacitor-camera/issues/67)) ([b110010](https://github.com/ionic-team/capacitor-camera/commit/b1100107688dee5fcf217e23cd8e457c63e2c38c))
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#90](https://github.com/ionic-team/capacitor-camera/issues/90)) ([f2c068c](https://github.com/ionic-team/capacitor-camera/commit/f2c068cda1733b64940503f426cd79552c45a050))
 
 ## [8.2.7](https://github.com/ionic-team/capacitor-camera/compare/v8.2.6...v8.2.7) (2026-11-27)
 
