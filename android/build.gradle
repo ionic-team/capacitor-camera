@@ -73,7 +73,7 @@ repositories {
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
     
-    implementation 'io.ionic.libs:ioncamera-android:1.0.4'
+    implementation 'io.ionic.libs:ioncamera-android:1.0.5'
 
     if (System.getenv("CAP_PLUGIN_PUBLISH") == "true") {
         implementation "com.capacitorjs:core:$capacitorVersion"
