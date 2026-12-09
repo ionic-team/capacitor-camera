@@ -1,5 +1,13 @@
 # Changelog
 
+## [9.0.1](https://github.com/ionic-team/capacitor-camera/compare/v9.0.0...v9.0.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* bump ion-android-camera to 1.0.4 and ion-ios-camera to 2.0.1 ([#112](https://github.com/ionic-team/capacitor-camera/issues/112)) ([545028d](https://github.com/ionic-team/capacitor-camera/commit/545028d5081d132bf2d9cc576ba2619492fb3695))
+* bump ion-android-camera to 1.0.5 ([#117](https://github.com/ionic-team/capacitor-camera/issues/117)) ([00bf7f9](https://github.com/ionic-team/capacitor-camera/commit/00bf7f9d5f5adcf45ea7fa6bc74d4d43bcd4d7d5))
+
 ## [9.0.0](https://github.com/ionic-team/capacitor-camera/compare/v8.2.7...v9.0.0) (2026-11-30)
 
 
