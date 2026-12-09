@@ -1,3 +1,10 @@
+## [8.2.8](https://github.com/ionic-team/capacitor-camera/compare/v8.2.7...v8.2.8) (2026-12-09)
+
+
+### Bug Fixes
+
+* bump ion-android-camera to 1.0.5 and ion-ios-camera to 2.0.1 ([#116](https://github.com/ionic-team/capacitor-camera/issues/116)) ([5f25069](https://github.com/ionic-team/capacitor-camera/commit/5f250693421ede243c018d81e037eb51881591a9))
+
 ## [8.2.7](https://github.com/ionic-team/capacitor-camera/compare/v8.2.6...v8.2.7) (2026-11-27)
 
 
