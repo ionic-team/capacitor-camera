@@ -33,6 +33,7 @@ import io.ionic.libs.ioncameralib.model.IONCAMRCameraParameters
 import io.ionic.libs.ioncameralib.model.IONCAMREditParameters
 import io.ionic.libs.ioncameralib.model.IONCAMRVideoParameters
 import io.ionic.libs.ioncameralib.model.IONCAMRError
+import io.ionic.libs.ioncameralib.model.IONCAMRGalleryParameters
 import io.ionic.libs.ioncameralib.model.IONCAMRMediaResult
 import io.ionic.libs.ioncameralib.model.IONCAMRMediaType
 import io.ionic.libs.ioncameralib.view.IONCAMRImageEditorActivity
@@ -200,7 +201,8 @@ class IonCameraFlow(
             limit = call.getInt("limit") ?: 0,
             includeMetadata = call.getBoolean("includeMetadata") ?: false,
             editable = IonEditableMode.fromString(call.getString("editable")),
-            quality = call.getInt("quality") ?: IonCameraSettings.DEFAULT_QUALITY,
+            // Any quality below 100 re-encodes the picked pictures, so the default keeps them untouched
+            quality = call.getInt("quality") ?: IONCAMRGalleryParameters.DEFAULT_QUALITY,
             width = call.getInt("targetWidth") ?: 0,
             height = call.getInt("targetHeight") ?: 0,
             correctOrientation = call.getBoolean("correctOrientation") ?: IonCameraSettings.DEFAULT_CORRECT_ORIENTATION
@@ -213,7 +215,7 @@ class IonCameraFlow(
         var limit: Int = 0,
         var includeMetadata: Boolean = false,
         var editable: IonEditableMode = IonEditableMode.NO,
-        var quality: Int = 90,
+        var quality: Int = IONCAMRGalleryParameters.DEFAULT_QUALITY,
         var width: Int = 0,
         var height: Int = 0,
         var correctOrientation: Boolean = true
@@ -571,7 +573,8 @@ class IonCameraFlow(
                 intent,
                 settings.includeMetadata,
                 { handleGalleryMediaResults(it) },
-                { sendError(it) }
+                { sendError(it) },
+                settings.toGalleryParameters()
             )
         }
     }
@@ -898,7 +901,9 @@ class IonCameraFlow(
                 {
                     handleGalleryMediaResults(it)
                 },
-                { sendError(it) })
+                { sendError(it) },
+                settings.toGalleryParameters()
+            )
         }
     }
 
@@ -921,6 +926,14 @@ class IonCameraFlow(
             { error ->
                 sendError(error)
             }
+        )
+    }
+
+    private fun IonGallerySettings.toGalleryParameters(): IONCAMRGalleryParameters {
+        return IONCAMRGalleryParameters(
+            targetWidth = width,
+            targetHeight = height,
+            quality = quality
         )
     }
 
