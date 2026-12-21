@@ -19,6 +19,20 @@ iOS requires the following usage description be added and filled out for your ap
 
 Read about [Configuring `Info.plist`](https://capacitorjs.com/docs/ios/configuration#configuring-infoplist) in the [iOS Guide](https://capacitorjs.com/docs/ios) for more information on setting iOS permissions in Xcode
 
+### CocoaPods
+
+`targetWidth`, `targetHeight` and `quality` in `chooseFromGallery` need version 2.0.2 or later of the native library, `IONCameraLib`. Projects using Swift Package Manager get it automatically. The CocoaPods trunk only has up to 2.0.0, where these options are ignored on iOS. To use them with CocoaPods, add the library from its git tag to your app's `ios/App/Podfile`:
+
+```ruby
+target 'App' do
+  capacitor_pods
+  # Add your Pods here
+  pod 'IONCameraLib', :git => 'https://github.com/ionic-team/ion-ios-camera.git', :tag => '2.0.2'
+end
+```
+
+Then run `pod update IONCameraLib` in `ios/App`. A plain `pod install` keeps the version locked in `Podfile.lock`.
+
 ## Android
 
 When picking existing images from the device gallery, the Android Photo Picker component is now used. The Photo Picker is available on devices that meet the following criteria:
