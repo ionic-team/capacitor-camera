@@ -1,3 +1,10 @@
+## [8.2.9](https://github.com/ionic-team/capacitor-camera/compare/v8.2.8...v8.2.9) (2026-12-21)
+
+
+### Bug Fixes
+
+* new blank 8.x release ([b916de0](https://github.com/ionic-team/capacitor-camera/commit/b916de09d96a434dc383ede08c6088279763e769))
+
 ## [8.2.8](https://github.com/ionic-team/capacitor-camera/compare/v8.2.7...v8.2.8) (2026-12-09)
 
 
