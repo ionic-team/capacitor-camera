@@ -1,3 +1,10 @@
+## [8.2.10](https://github.com/ionic-team/capacitor-camera/compare/v8.2.9...v8.2.10) (2026-12-22)
+
+
+### Bug Fixes
+
+* apply targetWidth, targetHeight and quality in chooseFromGallery ([#126](https://github.com/ionic-team/capacitor-camera/issues/126)) ([9d6780c](https://github.com/ionic-team/capacitor-camera/commit/9d6780cb8836728e9cdce4d4fc2c1ace17ce5fa6))
+
 ## [8.2.9](https://github.com/ionic-team/capacitor-camera/compare/v8.2.8...v8.2.9) (2026-12-21)
 
 
