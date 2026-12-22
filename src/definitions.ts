@@ -312,7 +312,10 @@ export interface ChooseFromGalleryOptions {
 
   /**
    * The quality of images to return, from 0-100.
-   * Only applicable for `MediaType.Photo` and JPEG format.
+   * With a value below 100, or with `targetWidth` and `targetHeight` set, the
+   * returned `uri` points to a new JPEG file with this quality, instead of the
+   * original image.
+   * Not applicable when videos are selected.
    * Note: This option is only supported on Android and iOS.
    *
    * @default 100
@@ -321,18 +324,24 @@ export interface ChooseFromGalleryOptions {
   quality?: number;
 
   /**
-   * The target width of photos to apply.
+   * The maximum width of the photos to return.
    * Must be a positive number, and used along `targetHeight`.
+   * Photos are scaled down to fit within `targetWidth` and `targetHeight`,
+   * keeping their aspect ratio, and are never scaled up. The returned `uri`
+   * points to a new JPEG file with the resized photo.
    * Not applicable when videos are selected.
    * Note: This option is only supported on Android and iOS.
    *
-   * @since 1.0.0
+   * @since 8.1.0
    */
   targetWidth?: number;
 
   /**
-   * The target width of photos to apply.
+   * The maximum height of the photos to return.
    * Must be a positive number, and used along `targetWidth`.
+   * Photos are scaled down to fit within `targetWidth` and `targetHeight`,
+   * keeping their aspect ratio, and are never scaled up. The returned `uri`
+   * points to a new JPEG file with the resized photo.
    * Not applicable when videos are selected.
    * Note: This option is only supported on Android and iOS.
    *
